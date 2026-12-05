@@ -23,6 +23,6 @@
 - 🇨🇦 [Nigerians.ca](https://www.nigerians.ca) - infrastructure for diaspora connection and commerce  
 - 🇳🇬 [Civic.ng](https://www.civic.ng) - systems for civic understanding and governance simulation
 - 🇳🇬 [Pattern.ng](https://www.pattern.ng) - - -- --- ----- -------- ... .
-- Y [Yoruba.ca](https://www.yoruba.ca) 
-- N [Names of God](https://namesofgod.kanmiobasa.com) 
+- Y [Yoruba.ca](https://www.yoruba.ca)
+- D [Dabanna.org](https://dabanna.org)
  
