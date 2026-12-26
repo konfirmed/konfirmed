@@ -21,7 +21,7 @@
 ### Passion Projects
 
 - 🇨🇦 [Nigerians.ca](https://www.nigerians.ca) - infrastructure for diaspora connection and commerce
-- 🇨🇦 [Canadasweb.ca](https://www.canadasweb.ca) - infrastructure for diaspora connection and commerce 
+- 🇨🇦 [Canadasweb.ca](https://www.canadasweb.ca) - Canadian web experiences, measured.
 - 🇳🇬 [Civic.ng](https://www.civic.ng) - systems for civic understanding and governance simulation
 - 🇳🇬 [Pattern.ng](https://www.pattern.ng) - - -- --- ----- -------- ... .
 - Y [Yoruba.ca](https://www.yoruba.ca)
