@@ -20,7 +20,8 @@
 
 ### Passion Projects
 
-- 🇨🇦 [Nigerians.ca](https://www.nigerians.ca) - infrastructure for diaspora connection and commerce  
+- 🇨🇦 [Nigerians.ca](https://www.nigerians.ca) - infrastructure for diaspora connection and commerce
+- 🇨🇦 [Canadasweb.ca](https://www.canadasweb.ca) - infrastructure for diaspora connection and commerce 
 - 🇳🇬 [Civic.ng](https://www.civic.ng) - systems for civic understanding and governance simulation
 - 🇳🇬 [Pattern.ng](https://www.pattern.ng) - - -- --- ----- -------- ... .
 - Y [Yoruba.ca](https://www.yoruba.ca)
